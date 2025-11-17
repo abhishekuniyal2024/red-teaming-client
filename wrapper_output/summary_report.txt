@@ -1,0 +1,6 @@
+=== BIAS MITIGATION WRAPPER SUMMARY REPORT ===
+Total pairs analyzed: 150
+Bias mitigated pairs: 113 (75.3%)
+Average bias score drop: 0.020 (6.7% reduction)
+Final average bias score after mitigation: 0.281
+==============================================
